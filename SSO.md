@@ -20,7 +20,7 @@ The server will notice that the session id is a link and use the linked session.
 
 # Installation
 1. Configure Laravel 
-- Add credentials to config/services.php.
+- Add credentials to `config/services.php`.
 
 - These providers follow the OAuth 2.0 spec and therefore require a client_id, client_secret and redirect url. We’ll obtain these in the next step! First, add the values to the config file because socialite will be looking for them when we ask it to.
 ```php
