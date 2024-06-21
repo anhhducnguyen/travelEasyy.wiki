@@ -90,3 +90,72 @@ Note: Submit major assignments:
 Report (Report, deployment link)
 Slides
 Source codes (before deployment)
+
+##### Step 1. Prepare the environment
+
+ 1. Create a Heroku account
+
+ 2. Register an account on [Heroku](https://www.heroku.com/).
+Install Heroku CLI:
+
+ 3. Download and install Heroku Command Line Interface (CLI) from Heroku CLI.
+Install Git:
+
+If you don't have it yet, install Git from [Git](https://git-scm.com/).
+
+##### Step 2. Prepare the encoding source
+ 1. Create web application:
+
+Create a web application in the language and framework of your choice (e.g. Node.js, Python, Ruby, Java, etc.).
+
+ 2. Create Procfile:
+
+Create a file named Procfile in the project root directory to define how your application should be run. Example for a Node.js application:
+
+``` bash
+web:node index.js
+```
+##### Step 3. Log in to Heroku and create the app
+
+1. Login to Heroku from CLI:
+
+``` bash
+heroku login
+```
+
+2. Create a new application:
+
+``` bash
+heroku created
+```
+
+##### Step 4. Push the source code to Heroku
+
+1. Create a Git repository if you don't already have one:
+
+``` bash
+initialize git
+```
+
+2. Add all files to Git and commit:
+
+``` bash
+git add .
+git commit -m "Initial commit"
+```
+
+3. Push source code to Heroku:
+
+``` bash
+git push heroku main
+```
+
+##### Step 5. Run the application
+
+1. Open the application on Heroku:
+
+``` bash
+heroku open
+```
+
+##### Step 6. Configure environment variables
