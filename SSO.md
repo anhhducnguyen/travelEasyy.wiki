@@ -45,7 +45,7 @@ http://127.0.0.1:8000/auth/google/callback
 https://traveleasy-99cc5a19f6e7.herokuapp.com/auth/google/callback
 ```
 
-#### Step 4. A modal will pop up with your apps client id and client secret. Add these values to your `.env` file:
+#### Step 4. A modal will pop up with your apps client id and client secret. Add these values to your `.env` file
 ```php
 GOOGLE_CLIENT_ID = 
 GOOGLE_SECRET_ID = 
@@ -53,7 +53,7 @@ GOOGLE_REDIRECT =
 ```
 #### Step 5. Update the users table migration 
 - Update your create_users_table migration to include these new fields.
-- You could alternatively create a new migration for adding theses columns, which would be good for an existing app:
+- You could alternatively create a new migration for adding theses columns, which would be good for an existing app.
 ```php
 <?php
 use Illuminate\Database\Migrations\Migration;
