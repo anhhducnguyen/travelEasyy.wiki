@@ -6,7 +6,7 @@ use Illuminate\Support\Facades\Auth;
 
     public function storeLogin(Request $req)
     {
-       if(Auth::attempt(['email'=>$req->email,'password'=>$req->password,'role'=> 0]))
+       if(Auth::attempt(['email'=>$req->email,'password'=>$req->password,'role'=> "user"]))
        {
             return redirect()->route('index')->with('success','Logged in successfully');
        } else {
