@@ -63,7 +63,7 @@ Specify domain values ​​for fields
 Database normalization, 3NF
 Use a database management system to build entities, attributes, and contacts
 
-#### Web Developments:
+#### Web Developments
 Technologies Front end: Back end: Database:
 Main function 2.1 What ? Why ? How ?
 Download files
