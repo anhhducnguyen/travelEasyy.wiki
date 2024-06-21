@@ -1,6 +1,6 @@
 # Authentication
 
-## Session: 
+## Session
 - Allows storing user information in the browser
 browse (username, product category, ...) throughout
 their working process.
