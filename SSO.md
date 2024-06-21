@@ -81,3 +81,27 @@ return new class extends Migration
 Route::get('/auth/google', [GoogleController::class, 'redirectToGoogle'])->name('auth.google');
 Route::get('/auth/google/callback', [GoogleController::class, 'handleGoogleCallback'])->name('auth.google.callback');
 ```
+
+7.
+```php
+public function handleGoogleCallback()
+    {
+        $user = Socialite::driver('google')->user(); 
+        $findUser = User::where('google_id',$user->id)->first();
+        if($findUser){
+            Auth::login($findUser);
+            return redirect()->route('index')->with('success','Logged in successfully');
+        }else{
+            $user = User::updateOrCreate([
+                'email' => $user->email,
+            ], [
+                'name' => $user->name,
+                'google_id' => $user->id,
+                'password' => encrypt('12345678'),
+            ]);
+         
+            Auth::login($user);
+        }
+        return redirect()->route('index');
+    }
+```
