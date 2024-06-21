@@ -1,6 +1,4 @@
-# Authentication
-
-## Session
+# Session
 - Allows storing user information in the browser
 browse (username, product category, ...) throughout
 their working process.
@@ -8,7 +6,7 @@ their working process.
 when the user leaves the Web application.
 - If necessary, information must be stored in the database.
 
-## How it works
+# How it works
 - Sessions work by creating a unique address
 (UID) for each user.
 - UID has a value of a random number sequence.
@@ -19,7 +17,7 @@ number of other session variables, all of which have prices
 value for each user when they access the application
 Web application.
 
-## Session lifetime
+# Session lifetime
 - Configure session lifetime in Laravel by going to `config\session.php`
 
 ```php
@@ -27,7 +25,7 @@ Web application.
 'lifetime' => env('SESSION_LIFETIME', 120),
 ```
 
-## Authenticates users based on their email, password, and role.
+# Authenticates users based on their email, password, and role.
 ```php
 use Illuminate\Support\Facades\Auth;
 
@@ -41,7 +39,7 @@ use Illuminate\Support\Facades\Auth;
        }
     }
 ```
-## Logs out the currently authenticated user.
+# Logs out the currently authenticated user.
 ```php
     public function logout()
     {
@@ -49,7 +47,7 @@ use Illuminate\Support\Facades\Auth;
         return redirect()->back()->with('success','Logout in successfully');
     }
 ```
-## Store user information
+# Store user information
 ```html
 @if(Auth::check())
    <!-- Displayed if the user is logged in -->
