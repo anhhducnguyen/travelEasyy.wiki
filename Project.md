@@ -66,13 +66,21 @@ Database normalization, 3NF
 Use a database management system to build entities, attributes, and contacts
 
 #### Web Developments
-Technologies Front end: Back end: Database:
-Main function 2.1 What ? Why ? How ?
-Download files
-Show files
-Registration
-CRUD subjects and documents
-Satistics
+Laravel: Framework PHP mã nguồn mở, giúp phát triển các ứng dụng web nhanh chóng và hiệu quả, với cấu trúc MVC và nhiều tính năng tiện ích như routing, Eloquent ORM, và blade templating.
+
+Aiven: Nền tảng dịch vụ đám mây cung cấp các cơ sở dữ liệu và dịch vụ nguồn mở (như PostgreSQL, Kafka, Redis) dưới dạng dịch vụ được quản lý hoàn toàn, giúp đơn giản hóa việc triển khai và quản lý.
+
+SSO (Single Sign-On): Cơ chế xác thực cho phép người dùng đăng nhập một lần và truy cập nhiều ứng dụng mà không cần phải đăng nhập lại, tăng cường bảo mật và trải nghiệm người dùng.
+
+Bootstrap: Framework CSS mã nguồn mở, giúp thiết kế giao diện web đáp ứng nhanh chóng và dễ dàng với các thành phần UI được xây dựng sẵn, như nút, biểu mẫu, và lưới hệ thống.
+
+Postman: Công cụ API phổ biến dùng để phát triển, kiểm thử, và quản lý API, cho phép gửi yêu cầu HTTP, kiểm tra phản hồi, và tạo bộ sưu tập API để tự động hóa kiểm thử.
+
+Heroku: Nền tảng dịch vụ đám mây (PaaS) cho phép các nhà phát triển triển khai, quản lý và mở rộng các ứng dụng mà không cần quản lý hạ tầng, hỗ trợ nhiều ngôn ngữ lập trình như Node.js, Ruby, Python.
+
+SMTP (Simple Mail Transfer Protocol): Giao thức chuẩn để gửi email qua Internet, được sử dụng rộng rãi trong các ứng dụng để gửi email từ máy chủ đến người nhận.
+
+XAMPP: Gói phần mềm mã nguồn mở bao gồm Apache, MySQL, PHP, và Perl, dùng để thiết lập môi trường phát triển web cục bộ trên máy tính, giúp dễ dàng phát triển và kiểm thử ứng dụng web.
 
 #### Web Deployment
 Deploy website on Heroku
