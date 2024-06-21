@@ -55,6 +55,7 @@ All domain values ​​of the columns present in the table (relation) contain o
 + Non-key attributes must directly depend on the primary key
 
 
+
 ### Analysis
 Personal information (Entity), attributes, what fields (Fields, attributes)
 Relationships between entities
