@@ -1,9 +1,9 @@
-### NF1: 
-Toàn bộ các miền giá trị của các cột có mặt trong bảng (quan hệ) đều chỉ chứa các giá trị nguyên tử (nguyên tố)
-### NF2: 
-+ LÀ NF1
-+ Các thuộc tính không khoá phải phụ thuộc hàm đầy đủ vào khoá chính
-### NF3:
-+ Là NF2
-+ Các thuộc tính không khoá phải phụ thuộc trực tiếp vào khoá chính
+###NF1:
+All domain values ​​of the columns present in the table (relation) contain only value elements (elements).
+###NF2:
++ IS NF1
++ Non-key attributes must have full functionality depending on the primary key
+###NF3:
++ It's NF2
++ Non-key attributes must directly depend on the primary key
 
