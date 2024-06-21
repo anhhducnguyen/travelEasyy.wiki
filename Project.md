@@ -54,6 +54,7 @@ All domain values ​​of the columns present in the table (relation) contain o
 + It's NF2
 + Non-key attributes must directly depend on the primary key
 
+![image](https://github.com/anhhducnguyen/travelEasyy/assets/124127169/0cfd7074-1402-4377-b8d0-98f66967dd8c)
 
 
 ### Analysis
