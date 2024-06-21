@@ -1,6 +1,6 @@
 # Authentication
 `UserController.php`
-- Authenticates users based on their email, password, and role.
+## Authenticates users based on their email, password, and role.
 ```php
 use Illuminate\Support\Facades\Auth;
 
@@ -14,7 +14,7 @@ use Illuminate\Support\Facades\Auth;
        }
     }
 ```
-- Logs out the currently authenticated user.
+## Logs out the currently authenticated user.
 ```php
     public function logout()
     {
