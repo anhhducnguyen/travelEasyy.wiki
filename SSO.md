@@ -37,6 +37,13 @@ php artisan make:auth
 3. Create your app in Google
    - Create a project: https://console.developers.google.com/projectcreate
    - Create credentials: https://console.developers.google.com/apis/credentials
+   - Authorized redirect URIs
+```bash
+http://127.0.0.1:8000/auth/google/callback
+```
+```bash
+https://traveleasy-99cc5a19f6e7.herokuapp.com/auth/google/callback
+```
 
 4. A modal will pop up with your apps client id and client secret. Add these values to your `.env` file:
 ```php
