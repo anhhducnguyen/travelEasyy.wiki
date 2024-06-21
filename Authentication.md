@@ -1,6 +1,6 @@
 # Authentication
 
-## Concept Session PHP: 
+## Session: 
 - Allows storing user information in the browser
 browse (username, product category, ...) throughout
 their working process.
@@ -27,7 +27,6 @@ Web application.
 'lifetime' => env('SESSION_LIFETIME', 120),
 ```
 
-`UserController.php`
 ## Authenticates users based on their email, password, and role.
 ```php
 use Illuminate\Support\Facades\Auth;
