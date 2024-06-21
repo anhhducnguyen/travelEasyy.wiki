@@ -45,11 +45,15 @@ Building a tour introduction and online tour booking website is the job of creat
 
 
 ### Database
-#### Defines component data
-#### Break down component data into the smallest parts used by the system
-#### Define tables and columns
-#### Identify primary keys, foreign keys, and relationships
-#### Test configuration database designed with standardized process
+#### NF1:
+All domain values ​​of the columns present in the table (relation) contain only value elements (elements).
+#### NF2:
++ IS NF1
++ Non-key attributes must have full functionality depending on the primary key
+#### NF3:
++ It's NF2
++ Non-key attributes must directly depend on the primary key
+
 
 ### Analysis
 Personal information (Entity), attributes, what fields (Fields, attributes)
