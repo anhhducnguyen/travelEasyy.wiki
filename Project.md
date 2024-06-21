@@ -36,33 +36,33 @@ Building a tour introduction and online tour booking website is the job of creat
 * Collect feedback: Collect test user and customer feedback to evaluate their experience and collect feedback to improve the website.
 * Optimal performance: Monitor website performance, including page load speed and conversion rate, and make necessary adjustments to improve performance.
 
-## UMLproject
+### UMLproject
 
-### Entity model diagram: 
+#### Entity model diagram: 
 [Entity model](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22UW8uLToWk2TmGCTRfEwL%22%7D)
-### UseCase diagram: 
+#### UseCase diagram: 
 [UseCase](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22jEhu4R0sl7Ym2NLxA3Mh%22%7D)
-### Activity diagram: 
+#### Activity diagram: 
 [Activity](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22CT_zwrTHj1BpMJcWZkTW%22%7D)
-### Sequence diagram: 
+#### Sequence diagram: 
 [Sequence](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22n1117ULwvE_Z6nBBALjo%22%7D)
 
 
-## Database:
-### Defines component data
-### Break down component data into the smallest parts used by the system
-### Define tables and columns
-### Identify primary keys, foreign keys, and relationships
-### Test configuration database designed with standardized process
+### Database:
+#### Defines component data
+#### Break down component data into the smallest parts used by the system
+#### Define tables and columns
+#### Identify primary keys, foreign keys, and relationships
+#### Test configuration database designed with standardized process
 
-## Analysis
+### Analysis
 Personal information (Entity), attributes, what fields (Fields, attributes)
 Relationships between entities
 Identify field keys of enforcement authorities
 Specify domain values ​​for fields
 Database normalization, 3NF
 Use a database management system to build entities, attributes, and contacts
-## Web Developments:
+### Web Developments:
 Technologies Front end: Back end: Database:
 Main function 2.1 What ? Why ? How ?
 Download files
@@ -70,7 +70,7 @@ Show files
 Registration
 CRUD subjects and documents
 Satistics
-## Web Deployment:
+### Web Deployment:
 Deploy website on Heroku
 Link (URL) project on Heroku
 Note: Submit major assignments:
