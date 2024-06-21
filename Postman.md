@@ -28,7 +28,7 @@
  * Select the data type (raw, form, json,...) and enter the corresponding data.
 
 ![image](https://github.com/anhhducnguyen/travelEasyy/assets/124127169/ff1a506d-57c3-48c8-888e-358488eaadc5)
-#Step 6: Submit request and view results
+# Step 6: Submit request and view results
 * After configuring the request, click the "Send" button to send the API request to the server. Postman will make the request and display the response from the server in the bottom window.
 * Check the response results from the server displayed in the Response window of Postman.
 * If necessary, you can use Postman features to debug and view more details about feedback information such as Headers, Status Code, Body,...
