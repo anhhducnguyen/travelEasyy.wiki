@@ -113,49 +113,52 @@ Create a web application in the language and framework of your choice (e.g. Node
 Create a file named Procfile in the project root directory to define how your application should be run. Example for a Node.js application:
 
 ``` bash
-web:node index.js
+web: vendor/bin/heroku-php-apache2 public/
 ```
 ##### Step 3. Log in to Heroku and create the app
 
-1. Login to Heroku from CLI:
+ 1. Login to Heroku from CLI:
 
 ``` bash
 heroku login
 ```
 
-2. Create a new application:
+ 2. Create a new application:
 
 ``` bash
-heroku created
+heroku create your-app-name ( traveleasy )
 ```
 
 ##### Step 4. Push the source code to Heroku
 
-1. Create a Git repository if you don't already have one:
+ 1. Check if you already have a Git repository:
 
 ``` bash
-initialize git
+git status
 ```
 
-2. Add all files to Git and commit:
+ 2. Add all files to Git and commit:
 
 ``` bash
 git add .
 git commit -m "Initial commit"
 ```
 
-3. Push source code to Heroku:
+ 3. Push source code to Heroku:
 
 ``` bash
 git push heroku main
 ```
 
-##### Step 5. Run the application
+##### Step 5. Configure environment variables
 
-1. Open the application on Heroku:
+![image](https://github.com/anhhducnguyen/travelEasyy/assets/124127169/c484c829-d07e-4c87-b5c1-0863c4939829)
+
+
+##### Step 6. Run the application
+
+ 1. Open the application on Heroku:
 
 ``` bash
 heroku open
 ```
-
-##### Step 6. Configure environment variables
