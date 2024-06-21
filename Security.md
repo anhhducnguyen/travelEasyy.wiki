@@ -1,19 +1,30 @@
-# Security
-## Possible risks
-- SQL injection vulnerabilities: SQL Injection occurs when a web application allows users to input data into SQL queries in an unsafe manner, leading to the possibility of executing malicious SQL commands.
-- Cross-Site Scripting (XSS): XSS occurs when an application allows users to enter data that may contain malicious JavaScript code, which is then displayed back to other users without checking or encryption.
-- Cross-Site Request Forgery (CSRF): CSRF is when a user is unaware they are sending a malicious request to a web application they have authenticated, resulting in unwanted actions being taken.
-- Insecure Direct Object References (IDOR): IDOR occurs when an application allows direct access to objects based on user input without checking permissions, resulting in the exposure of other users' information or data.
-- Broken Authentication and Session Management: This issue occurs when authentication and session management mechanisms are not configured or implemented properly, leading to the risk of attacks from password guessing, session theft, or account hijacking. clause.
-- Security Misconfiguration: Security Misconfiguration occurs when the system or application is not properly configured for security, leading to security vulnerabilities.
-- Sensitive Data Exposure: Sensitive data exposure occurs when information such as passwords, credit card information or personal data is not properly protected.
-- Using Components with Known Vulnerabilities: Using libraries, modules or software with known security vulnerabilities that have not been patched.
-- Insufficient Logging and Monitoring: Failure to fully record or monitor system activity, leading to failure to promptly detect unusual behavior or attacks.
-- File Upload Vulnerabilities: Vulnerabilities related to uploading files without proper inspection, which can lead to malicious code execution or information disclosure.
-- Application error 500 (Not Found): Error 500 occurs when the server encounters an unknown problem and cannot process the request.
-- Key Exposure or Rubbish Character: Revealing sensitive information such as API keys, encryption keys or unwanted characters appearing in data
+### Possible risks
+#### 1.SQL injection vulnerabilities: 
+SQL Injection occurs when a web application allows users to input data into SQL queries in an unsafe manner, leading to the possibility of executing malicious SQL commands.
+#### 2.Cross-Site Scripting (XSS): 
+XSS occurs when an application allows users to enter data that may contain malicious JavaScript code, which is then displayed back to other users without checking or encryption.
+#### 3.Cross-Site Request Forgery (CSRF): 
+CSRF is when a user is unaware they are sending a malicious request to a web application they have authenticated, resulting in unwanted actions being taken.
+#### 4.Insecure Direct Object References (IDOR): 
+IDOR occurs when an application allows direct access to objects based on user input without checking permissions, resulting in the exposure of other users' information or data.
+#### 5.Broken Authentication and Session Management: 
+This issue occurs when authentication and session management mechanisms are not configured or implemented properly, leading to the risk of attacks from password guessing, session theft, or account hijacking. clause.
+#### 6.Security Misconfiguration: 
+Security Misconfiguration occurs when the system or application is not properly configured for security, leading to security vulnerabilities.
+#### 7.Sensitive Data Exposure: 
+Sensitive data exposure occurs when information such as passwords, credit card information or personal data is not properly protected.
+#### 8.Using Components with Known Vulnerabilities: 
+Using libraries, modules or software with known security vulnerabilities that have not been patched.
+#### 9.Insufficient Logging and Monitoring: 
+Failure to fully record or monitor system activity, leading to failure to promptly detect unusual behavior or attacks.
+#### 10.File Upload Vulnerabilities: 
+Vulnerabilities related to uploading files without proper inspection, which can lead to malicious code execution or information disclosure.
+#### 11.Application error 500 (Not Found): 
+Error 500 occurs when the server encounters an unknown problem and cannot process the request.
+#### 12.Key Exposure or Rubbish Character: 
+Revealing sensitive information such as API keys, encryption keys or unwanted characters appearing in data
 
-## How to limit these risks
+### How to limit these risks
 1. SQL Injection
 - Use Eloquent ORM or Query Builder: Laravel provides Eloquent ORM and Query Builder to build safe queries
 ```php
