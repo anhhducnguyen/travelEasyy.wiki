@@ -82,7 +82,7 @@ Route::get('/auth/google', [GoogleController::class, 'redirectToGoogle'])->name(
 Route::get('/auth/google/callback', [GoogleController::class, 'handleGoogleCallback'])->name('auth.google.callback');
 ```
 
-7.
+7. Handles callbacks from Google's OAuth authentication service
 ```php
 public function handleGoogleCallback()
     {
