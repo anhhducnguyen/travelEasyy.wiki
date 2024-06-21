@@ -107,10 +107,18 @@ Building a tour introduction and online tour booking website is the job of creat
 * Functional testing: Conduct full testing to ensure that every function on the website works correctly and smoothly.
 * Collect feedback: Collect test user and customer feedback to evaluate their experience and collect feedback to improve the website.
 * Optimal performance: Monitor website performance, including page load speed and conversion rate, and make necessary adjustments to improve performance.
-#UMLproject
-Structure diagram (Structure diagram)
 
-Detailed diagram (Behavior diagram) (sequence diagram, activity diagram...)
+# UMLproject
+
+- Entity model diagram: 
+[Entity model](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22UW8uLToWk2TmGCTRfEwL%22%7D)
+- UseCase diagram: 
+[UseCase](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22jEhu4R0sl7Ym2NLxA3Mh%22%7D)
+- Activity diagram: 
+[Activity](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22CT_zwrTHj1BpMJcWZkTW%22%7D)
+- Sequence diagram: 
+[Sequence](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22n1117ULwvE_Z6nBBALjo%22%7D)
+
 
 # Database:
 ## Defines component data
