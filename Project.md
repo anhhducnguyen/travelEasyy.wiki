@@ -65,31 +65,24 @@ Specify domain values ​​for fields
 Database normalization, 3NF
 Use a database management system to build entities, attributes, and contacts
 
-#### Web Developments
-Laravel: Framework PHP mã nguồn mở, giúp phát triển các ứng dụng web nhanh chóng và hiệu quả, với cấu trúc MVC và nhiều tính năng tiện ích như routing, Eloquent ORM, và blade templating.
+### Web Developments
+1. Laravel: An open-source PHP framework that facilitates rapid and efficient web application development, featuring an MVC architecture and useful utilities such as routing, Eloquent ORM, and Blade templating.
 
-Aiven: Nền tảng dịch vụ đám mây cung cấp các cơ sở dữ liệu và dịch vụ nguồn mở (như PostgreSQL, Kafka, Redis) dưới dạng dịch vụ được quản lý hoàn toàn, giúp đơn giản hóa việc triển khai và quản lý.
+2. Aiven: A cloud service platform offering managed open-source databases and services (such as PostgreSQL, Kafka, Redis), simplifying deployment and management processes.
 
-SSO (Single Sign-On): Cơ chế xác thực cho phép người dùng đăng nhập một lần và truy cập nhiều ứng dụng mà không cần phải đăng nhập lại, tăng cường bảo mật và trải nghiệm người dùng.
+3. SSO (Single Sign-On): An authentication mechanism allowing users to log in once and access multiple applications without needing to log in again, enhancing security and user experience.
 
-Bootstrap: Framework CSS mã nguồn mở, giúp thiết kế giao diện web đáp ứng nhanh chóng và dễ dàng với các thành phần UI được xây dựng sẵn, như nút, biểu mẫu, và lưới hệ thống.
+4. Bootstrap: An open-source CSS framework that enables quick and easy responsive web design with pre-built UI components like buttons, forms, and grid systems.
 
-Postman: Công cụ API phổ biến dùng để phát triển, kiểm thử, và quản lý API, cho phép gửi yêu cầu HTTP, kiểm tra phản hồi, và tạo bộ sưu tập API để tự động hóa kiểm thử.
+5. Postman: A popular API tool used for developing, testing, and managing APIs, allowing HTTP request sending, response inspection, and API collection creation for automated testing.
 
-Heroku: Nền tảng dịch vụ đám mây (PaaS) cho phép các nhà phát triển triển khai, quản lý và mở rộng các ứng dụng mà không cần quản lý hạ tầng, hỗ trợ nhiều ngôn ngữ lập trình như Node.js, Ruby, Python.
+6. Heroku: A cloud platform as a service (PaaS) that enables developers to deploy, manage, and scale applications without managing infrastructure, supporting multiple programming languages like Node.js, Ruby, Python.
 
-SMTP (Simple Mail Transfer Protocol): Giao thức chuẩn để gửi email qua Internet, được sử dụng rộng rãi trong các ứng dụng để gửi email từ máy chủ đến người nhận.
+7. SMTP (Simple Mail Transfer Protocol): A standard protocol for sending emails over the Internet, widely used in applications to send emails from a server to recipients.
 
-XAMPP: Gói phần mềm mã nguồn mở bao gồm Apache, MySQL, PHP, và Perl, dùng để thiết lập môi trường phát triển web cục bộ trên máy tính, giúp dễ dàng phát triển và kiểm thử ứng dụng web.
+8. XAMPP: An open-source software package including Apache, MySQL, PHP, and Perl, used to set up a local web development environment on a computer, facilitating easy development and testing of web applications.
 
-#### Web Deployment
-Deploy website on Heroku
-Link (URL) project on Heroku
-Note: Submit major assignments:
-
-Report (Report, deployment link)
-Slides
-Source codes (before deployment)
+### Web Deployment
 
 ##### Step 1. Prepare the environment
 
