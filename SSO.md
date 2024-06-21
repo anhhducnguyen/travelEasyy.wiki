@@ -19,7 +19,7 @@ The broker can create the same link hash using the token (from the cookie), the 
 The server will notice that the session id is a link and use the linked session. As such, the broker and client are using the same session. When another broker joins in, it will also use the same session.
 
 # Installation
-#### 1. Configure Laravel 
+#### Step 1. Configure Laravel 
 - Add credentials to `config/services.php`.
 
 - These providers follow the OAuth 2.0 spec and therefore require a client_id, client_secret and redirect url. We’ll obtain these in the next step! First, add the values to the config file because socialite will be looking for them when we ask it to.
@@ -30,11 +30,11 @@ The server will notice that the session id is a link and use the linked session.
     'redirect'      => env('GOOGLE_REDIRECT')
 ],
 ```
-#### 2. Create the basic authentication scaffold 
+#### Step 2. Create the basic authentication scaffold 
 ```
 php artisan make:auth
 ```
-#### 3. Create your app in Google
+#### Step 3. Create your app in Google
    - Create a project: [project create](https://console.developers.google.com/projectcreate)
    - Create credentials: [credentials](https://console.developers.google.com/apis/credentials)
    - Authorized redirect URIs
@@ -45,13 +45,13 @@ http://127.0.0.1:8000/auth/google/callback
 https://traveleasy-99cc5a19f6e7.herokuapp.com/auth/google/callback
 ```
 
-#### 4. A modal will pop up with your apps client id and client secret. Add these values to your `.env` file:
+#### Step 4. A modal will pop up with your apps client id and client secret. Add these values to your `.env` file:
 ```php
 GOOGLE_CLIENT_ID = 
 GOOGLE_SECRET_ID = 
 GOOGLE_REDIRECT = 
 ```
-#### 5. Update the users table migration 
+#### Step 5. Update the users table migration 
 - Update your create_users_table migration to include these new fields.
 - You could alternatively create a new migration for adding theses columns, which would be good for an existing app:
 ```php
@@ -75,14 +75,14 @@ return new class extends Migration
 };
 ```
 
-#### 6. SSO route
+#### Step 6. SSO route
 ```php
 //SSO
 Route::get('/auth/google', [GoogleController::class, 'redirectToGoogle'])->name('auth.google');
 Route::get('/auth/google/callback', [GoogleController::class, 'handleGoogleCallback'])->name('auth.google.callback');
 ```
 
-#### 7. Handles callbacks from Google's OAuth authentication service
+#### Step 7. Handles callbacks from Google's OAuth authentication service
 ```php
 public function handleGoogleCallback()
     {
