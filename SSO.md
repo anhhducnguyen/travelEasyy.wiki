@@ -35,8 +35,8 @@ The server will notice that the session id is a link and use the linked session.
 php artisan make:auth
 ```
 #### 3. Create your app in Google
-   - Create a project: https://console.developers.google.com/projectcreate
-   - Create credentials: https://console.developers.google.com/apis/credentials
+   - Create a project: [project create](https://console.developers.google.com/projectcreate)
+   - Create credentials: [credentials](https://console.developers.google.com/apis/credentials)
    - Authorized redirect URIs
 ```bash
 http://127.0.0.1:8000/auth/google/callback
