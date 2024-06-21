@@ -1,6 +1,6 @@
 # Authentication
 `UserController.php`
-- Authenticates users based on their email, password, and role (role must be 0).
+- Authenticates users based on their email, password, and role.
 ```php
 use Illuminate\Support\Facades\Auth;
 
