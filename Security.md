@@ -25,7 +25,7 @@ Error 500 occurs when the server encounters an unknown problem and cannot proces
 Revealing sensitive information such as API keys, encryption keys or unwanted characters appearing in data
 
 ### How to limit these risks
-1. SQL Injection
+#### 1. SQL Injection
 - Use Eloquent ORM or Query Builder: Laravel provides Eloquent ORM and Query Builder to build safe queries
 ```php
 // Use Eloquent ORM
@@ -42,7 +42,7 @@ $users = DB::table('users')->where('email', $email)->get();
 DB::select('select * from users where email = ?', [$email]);
 ```
 
-2. Cross-Site Scripting (XSS)
+#### 2. Cross-Site Scripting (XSS)
 - Use Blade template engine: Laravel's Blade automatically escapes variables.
 ```php
 // In Blade template
@@ -54,11 +54,11 @@ DB::select('select * from users where email = ?', [$email]);
 echo e($user->name);
 ```
 
-3. Cross-Site Request Forgery (CSRF)
+#### 3. Cross-Site Request Forgery (CSRF)
  - Use of CSRF tokens: Laravel automatically protects against CSRF using tokens
  - Check CSRF token in important requests: Laravel automatically handles this through the CSRF middleware.
 
-4. Insecure Direct Object References (IDOR)
+#### 4. Insecure Direct Object References (IDOR)
  - Use middleware and policies: Laravel provides middleware and policies to control access to resources.
 ```php
 // Middleware example
@@ -78,7 +78,7 @@ if ($request->user()->id !== $post->user_id) {
 }
 ```
 
-5. Broken Authentication and Session Management
+#### 5. Broken Authentication and Session Management
  - Use Laravel's built-in authentication system: Laravel provides powerful and easy-to-use authentication mechanisms.
 ```php
 //Use auth middleware
@@ -93,7 +93,7 @@ Route::get('/profile', 'ProfileController@index')->middleware('auth');
 'secure' => true, // Only transmit session over HTTPS
 ```
 
-6. Security Misconfiguration
+#### 6. Security Misconfiguration
 - Check and properly configure `.env files`: Ensure that sensitive information is not exposed.
 ```php
 APP_DEBUG=false
@@ -101,7 +101,7 @@ APP_DEBUG=false
 - Ensure that APP_DEBUG=false in production environments: To avoid revealing detailed error information.
 - Correctly configure file and folder permissions: Ensure that files and folders such as `storage` and `bootstrap/cache` have the appropriate permissions.
 
-7. Sensitive Data Exposure
+#### 7. Sensitive Data Exposure
 - Use Laravel's encryption mechanism: Laravel provides methods to encrypt data.
 ```php
 use Illuminate\Support\Facades\Crypt;
@@ -115,14 +115,14 @@ $hashed = Hash::make('password');
 ```
 - Use HTTPS: To protect data during transmission.
 
-8. Using Components with Known Vulnerabilities
+#### 8. Using Components with Known Vulnerabilities
  - Regularly update libraries and dependencies: Use composer update to update libraries.
 ```bash
 composer update
 ```
 - Use vulnerability testing tools: Such as `Snyk` or `OWASP Dependency-Check` to check libraries for security vulnerabilities.
 
-9. Insufficient Logging and Monitoring
+#### 9. Insufficient Logging and Monitoring
  - Failure to fully record or monitor system activity, leading to failure to promptly detect unusual behavior or attacks.
  - Use Laravel's `logging` system: Laravel provides methods to log critical activities and errors.
 
@@ -134,7 +134,7 @@ Log::info('User login', ['id' => $user->id]);
 
  - Set up application monitoring: Use tools like Sentry or New Relic to monitor and get notified about issues 
 
-10. File Upload Vulnerabilities
+#### 10. File Upload Vulnerabilities
  - Check and validate file types before uploading: Only valid file types are allowed.
 ```php
 $request->validate([
@@ -152,7 +152,7 @@ $path = $request->file('avatar')->storeAs(
 );
 ```
 
-11. Application Error 500 (Internal Server Error)
+#### 11. Application Error 500 (Internal Server Error)
  - Risk: Error 500 occurs when the server encounters an unknown problem and cannot process the request.
  - Check the source code: Make sure the source code has no syntax or logic errors.
  - Logging: Record errors that occur for analysis and repair.
@@ -165,7 +165,7 @@ Log::error('Something went wrong', ['exception' => $e]);
 ```php 
 return response()->view('errors.500', [], 500);
 ```
-12. Key Exposure or Rubbish Character
+#### 12. Key Exposure or Rubbish Character
  - Risk: Revealing sensitive information such as API keys, encryption keys or unwanted characters appearing in data.
  - Do not store keys directly in the source code: Use .env files to store sensitive information.
 ```php
