@@ -1,0 +1,3 @@
+- Password is too short
+- Invoices sent to customers need to include logo, tax code, and company address, ...
+- Confirmation email sent to customers requiring additional information to contact
