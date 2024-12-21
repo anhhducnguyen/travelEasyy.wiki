@@ -1,6 +1,6 @@
 ## Members
 
-1. Vu Minhh Phong
+1. Vu Minh Phong
 2. Nguyen Duc Anh
 
 ## Topic
